@@ -1,0 +1,32 @@
+[
+  {
+    "spor": "F",
+    "gun": "Perşembe",
+    "saat": "20:45",
+    "lig": "UEFA Avrupa Ligi",
+    "ev": "Fenerbahçe",
+    "dep": "Lyon",
+    "ms1": 2.12,
+    "msx": 3.40,
+    "ms2": 3.15,
+    "cizgi": 2.5,
+    "alt": 1.86,
+    "ust": 1.94,
+    "skor": "0-0"
+  },
+  {
+    "spor": "F",
+    "gun": "Perşembe",
+    "saat": "23:00",
+    "lig": "UEFA Avrupa Ligi",
+    "ev": "Ajax",
+    "dep": "Galatasaray",
+    "ms1": 2.25,
+    "msx": 3.50,
+    "ms2": 2.85,
+    "cizgi": 2.5,
+    "alt": 1.72,
+    "ust": 2.10,
+    "skor": "0-0"
+  }
+]
